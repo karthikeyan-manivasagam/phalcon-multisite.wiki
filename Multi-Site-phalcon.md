@@ -12,7 +12,6 @@ This is the multi site Skeleton  built in phalcon
 
 5. Views folder will have n number of volt templates, one specific volt template can be overridden for site specfic changes with out creating whole views folder in all sites rather just by creating single volt template file.
 
-
 	multisite/shared 
 	├── apps
 	│   ├── common
@@ -52,6 +51,7 @@ This is the multi site Skeleton  built in phalcon
 	    └── example.com   (Will contain Js CS Images to support site specific theme)
 	    └── example2.com  (Will contain Js CS Images to support site specific theme)
 	    └── index.php
+
 
 # **Steps to achieve it**
 

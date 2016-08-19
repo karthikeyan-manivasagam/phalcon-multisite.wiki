@@ -28,7 +28,7 @@ This is the multi site Skeleton  built in phalcon
 
 
 
-multisite/shared 
+        multisite/shared 
 	├── apps
 	│   ├── common
 	│   │   ├── controllers        (Register namespace Common/Controller)

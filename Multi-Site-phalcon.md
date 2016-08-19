@@ -2,7 +2,7 @@
 
 This is the multi site Skeleton  built in phalcon
 
-With shared common views ,models and controllers among multiple websites without duplicating the whole view folder
+With shared common views ,models and controllers among multiple websites without duplicating the whole views folder in all websites
 
 
 	multisite/shared 

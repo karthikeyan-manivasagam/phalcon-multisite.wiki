@@ -2,7 +2,15 @@
 
 This is the multi site Skeleton  built in phalcon
 
-With shared common views ,models and controllers among multiple websites without duplicating the whole views folder in all websites
+1. Shared / site specific common views, models and controllers among multiple websites 
+
+2. Advantage here is without duplicating the whole views folder in all websites
+
+3. Also can create the different module.php for each websites, Can have different database or same database for websites. 
+
+4. Each websites in this multisite setup can have phalcon multi module setup separately.  
+
+5. Views folder will have n number of volt templates, one specific volt template can be overridden for site specfic changes with out creating whole views folder in all sites rather just by creating single volt template file.
 
 
 	multisite/shared 
